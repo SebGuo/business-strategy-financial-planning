@@ -1,4 +1,4 @@
-[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **A03** &nbsp; / &nbsp; Business strategy
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **A03** &nbsp; / &nbsp; Business strategy &nbsp; / &nbsp; [Case study](https://sebguo.github.io/cases/a03/) · [Portfolio](https://sebguo.github.io/)
 
 # Business Strategy & Financial Planning / BlockBuddy
 
