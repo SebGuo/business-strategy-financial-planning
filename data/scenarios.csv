@@ -1,0 +1,7 @@
+scenario,employer_pct,ad_pct,subscription_pct,cost_pct,funding,variable_pct
+Base plan,100,100,100,100,650000,5
+No advertising,100,0,100,100,650000,5
+Employer shortfall,80,100,100,100,650000,5
+Higher operating costs,100,100,100,115,650000,5
+Combined downside,80,0,90,115,650000,5
+Stronger employer demand,120,100,100,100,650000,5

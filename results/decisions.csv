@@ -1,0 +1,7 @@
+scenario,first_profit,recovery,first_shortfall,lowest_year_end,bridge_needed,y4_operating,y4_gap,y5_cash
+Stronger employer demand,4,5.0,,230770.0,0.0,212156.0,0.0,1355606.0
+Base plan,4,5.0,,157715.0,0.0,94280.0,0.0,943705.0
+No advertising,5,,,133245.0,0.0,-720.0,757.89,587455.0
+Higher operating costs,5,,4.0,-1805.0,1805.0,-17320.0,18231.58,536905.0
+Employer shortfall,5,,,61064.0,0.0,-23596.0,24837.89,531804.0
+Combined downside,5,,3.0,-333545.0,333545.0,-245586.0,258511.58,-290241.0
