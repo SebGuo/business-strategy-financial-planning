@@ -1,6 +1,6 @@
-[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **UPF / 06** &nbsp; / &nbsp; Business strategy
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **A03** &nbsp; / &nbsp; Business strategy
 
-# BlockBuddy · Business Strategy & Financial Planning
+# Business Strategy & Financial Planning / BlockBuddy
 
 **Sebastian Guo · A blockchain information and careers platform**
 
